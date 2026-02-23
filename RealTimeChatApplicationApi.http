@@ -1,0 +1,6 @@
+@RealTimeChatApplicationApi_HostAddress = http://localhost:5135
+
+GET {{RealTimeChatApplicationApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
